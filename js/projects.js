@@ -12,7 +12,7 @@ const projects = [
       status: "無料β版公開中",
       date: "2026-12-20",
       dateLabel: "2026年12月20日",
-      url: "https://sololio-prod.turumi4551.workers.dev/",
+      url: "https://sololio-prod.itexperiment-lab.workers.dev",
     },
     features: [
       "顧客情報の登録・管理",
